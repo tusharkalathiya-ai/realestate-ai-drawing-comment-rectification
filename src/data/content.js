@@ -62,4 +62,13 @@ export const content = {
     ],
   },
   cta: { title: "Send us a drawing", sub: "See it resolve your comments.", label: "Send us a drawing", href: CONTACT },
+  footer: {
+    note: "AI drawing comment rectification for engineering teams.",
+    // Unsplash photos, Unsplash License: photo-1716037991590-c975184b37df, photo-1655975719898-8f3432eed322, photo-1768677903496-becc4be07258
+    images: [
+      { src: "/images/footer-1.webp", alt: "A site engineer in a hard hat holding up a printed plan" },
+      { src: "/images/footer-2.webp", alt: "A crane beside a building under construction" },
+      { src: "/images/footer-3.webp", alt: "A worker on a reinforcement bar grid at a construction site" },
+    ],
+  },
 };
