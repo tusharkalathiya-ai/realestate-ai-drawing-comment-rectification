@@ -66,8 +66,8 @@ export const content = {
     sub: "See it resolve your comments.",
     label: "Send us a drawing",
     href: CONTACT,
-    // Background photo (decorative). Unsplash photo-1655975719898-8f3432eed322, a crane beside a building under construction (Unsplash License)
-    bg: { src: "/images/closing-bg.webp", pos: "center 60%" },
+    // Background photo (decorative). Unsplash photo-1762146828422-50a8bd416d3c, building floor-plan drawings spread out on a surface (Unsplash License), cropped
+    bg: { src: "/images/closing-bg.webp", pos: "center" },
   },
   footer: { note: "AI drawing comment rectification for engineering teams." },
 };
