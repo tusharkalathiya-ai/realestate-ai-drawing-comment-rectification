@@ -17,8 +17,9 @@ export const content = {
     title: ["Resolve drawing comments", "in under a minute, not hours"],
     sub: "Upload a PDF, get a revised drawing with every comment answered. Your engineer just reviews.",
     primary: { label: "Send us a drawing", href: CONTACT },
-    bg: "/images/hero-site.webp", // Unsplash photo-1772442198624-4fc4d7281e89, man reviews blueprints at a construction site (Unsplash License)
-    bgPos: "center 30%",
+    bg: "/images/hero-plans.webp", // Unsplash photo-1762146828422-50a8bd416d3c, architectural blueprints spread out on a surface (Unsplash License), cropped
+    bgPos: "center",
+    tint: [0.5, 0.66, 0.88], // lighter than the default so the blueprints stay visible behind the text
   },
   // A real-world photo (not an app screenshot) for this page.
   // Unsplash photo-1581092583537-20d51b4b4f1b, people reviewing architectural blueprints (Unsplash License), cropped.
