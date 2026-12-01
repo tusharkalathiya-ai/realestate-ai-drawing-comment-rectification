@@ -1,0 +1,53 @@
+.dr { margin: 0; padding: clamp(16px, 3vw, 32px); background: #fff; font-family: var(--font-dm-sans), system-ui, sans-serif; color: #0b1320; }
+
+/* Key figures (from a real results screen) */
+.dr-figures { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 0 0 clamp(16px, 2.4vw, 24px); padding-bottom: clamp(14px, 2vw, 20px); border-bottom: 1px solid #e3e7ee; }
+.dr-figures div { display: flex; flex-direction: column; gap: 4px; }
+.dr-figures dd { margin: 0; font-size: clamp(24px, 3.2vw, 38px); font-weight: 300; line-height: 1; letter-spacing: -.02em; }
+.dr-figures dt { font-size: 13px; color: #5a6372; }
+
+.dr-body { display: grid; grid-template-columns: 1.7fr 1fr; gap: clamp(14px, 2.4vw, 28px); align-items: stretch; }
+
+/* Drawing sheet with pinned comments */
+.dr-sheet { position: relative; min-height: 240px; overflow: hidden; border: 1px solid #dde2e9; border-radius: 12px; background: #f7f9fc; background-image: linear-gradient(#e9eef5 1px, transparent 1px), linear-gradient(90deg, #e9eef5 1px, transparent 1px); background-size: 24px 24px; }
+.dr-plan { display: block; width: 100%; height: 100%; }
+.dr-pin { position: absolute; display: grid; place-items: center; width: 30px; height: 30px; margin: -15px 0 0 -15px; padding: 0; border: 2px solid #fff; border-radius: 50%; color: #fff; font: 600 13px var(--font-dm-sans), sans-serif; cursor: pointer; box-shadow: 0 3px 8px #0b132055; transition: transform .15s, box-shadow .15s; }
+.dr-pin:hover { transform: scale(1.12); }
+.dr-pin:focus-visible { outline: 3px solid #7d9bff; outline-offset: 2px; }
+.dr-applied { background: #1f9d62; }
+.dr-checklist { background: #d99a00; }
+.dr-on { transform: scale(1.22); box-shadow: 0 0 0 4px #2f5bdc55, 0 3px 8px #0b132055; }
+.dr-on:hover { transform: scale(1.22); }
+
+/* Detail panel */
+.dr-panel { display: flex; flex-direction: column; gap: 12px; padding: 18px; border-radius: 12px; background: #151a24; color: #fff; animation: dr-pop .16s ease-out; }
+.dr-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.dr-head strong { font-size: 16px; font-weight: 600; }
+.dr-badge { padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+.dr-badge.dr-applied { background: #12351f; color: #6ee7a0; }
+.dr-badge.dr-checklist { background: #3a2c0d; color: #f5c451; }
+.dr-quote { margin: 0; font-size: 15px; line-height: 1.5; }
+.dr-did { margin: 0; font-size: 14px; line-height: 1.55; color: #ffffffb3; }
+.dr-ba { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.dr-ba div { display: flex; flex-direction: column; gap: 4px; padding: 10px 12px; border-radius: 8px; background: #ffffff0f; font-size: 13px; }
+.dr-ba small { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #ffffff80; }
+.dr-actions { display: flex; gap: 8px; margin-top: auto; }
+.dr-actions button { flex: 1; min-height: 40px; border: 1px solid #ffffff40; border-radius: 999px; background: none; color: #fff; font: 600 14px var(--font-dm-sans), sans-serif; cursor: pointer; }
+.dr-actions button:hover { background: #ffffff1a; }
+.dr-actions button:focus-visible { outline: 3px solid #7d9bff; outline-offset: 2px; }
+.dr-yes[aria-pressed="true"] { border-color: #1f9d62; background: #1f9d62; }
+.dr-no[aria-pressed="true"] { border-color: #d6455d; background: #d6455d; }
+@keyframes dr-pop { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+
+.dr-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 20px; margin-top: 16px; font-size: 13px; color: #4a5160; }
+.dr-legend span { display: inline-flex; align-items: center; gap: 8px; }
+.dr-dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; }
+.dr-legend em { margin-left: auto; font-style: normal; font-size: 12px; color: #7a8190; }
+
+@media (max-width: 760px) {
+  .dr-figures { grid-template-columns: repeat(2, 1fr); }
+  .dr-body { grid-template-columns: 1fr; }
+  .dr-sheet { min-height: 200px; }
+  .dr-legend em { margin-left: 0; width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { .dr-pin, .dr-panel { transition: none; animation: none; } .dr-pin:hover { transform: none; } }
