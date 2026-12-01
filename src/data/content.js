@@ -9,22 +9,24 @@ export const content = {
     description: "Upload a PDF drawing and get a revised drawing with every consultant comment answered in under a minute. Engineers review the changes instead of making them.",
     headline: "AI turns consultant comments into corrected engineering drawings",
     keywords: ["AI drawing rectification", "engineering drawing comments", "PDF markup automation", "consultant comments", "document automation", "PyMuPDF", "Real Estate OS"],
-    image: "/images/drawing-results.jpg",
-    imageAlt: "Drawing rectification results screen with the corrected engineering drawing",
+    image: "/images/review-plans.webp",
+    imageAlt: "An engineer marking up a printed engineering drawing",
   },
   nav: { label: "Send us a drawing", href: CONTACT },
   hero: {
     title: ["Resolve drawing comments", "in under a minute, not hours"],
     sub: "Upload a PDF, get a revised drawing with every comment answered. Your engineer just reviews.",
     primary: { label: "Send us a drawing", href: CONTACT },
-    bg: "/images/drawing-plans.webp", // Unsplash Yn8D5B8C-eY, architectural drawing sheet with drafting tools (Unsplash License)
-    bgPos: "center 50%",
+    bg: "/images/hero-site.webp", // Unsplash photo-1772442198624-4fc4d7281e89, man reviews blueprints at a construction site (Unsplash License)
+    bgPos: "center 30%",
   },
+  // A real-world photo (not an app screenshot) for this page.
+  // Unsplash photo-1581092583537-20d51b4b4f1b, people reviewing architectural blueprints (Unsplash License), cropped.
   product: {
-    src: "/images/drawing-results.jpg",
-    alt: "Drawing rectification results screen with the corrected engineering drawing and download options",
-    width: 830,
-    height: 508,
+    src: "/images/review-plans.webp",
+    alt: "An engineer marking up a printed engineering drawing",
+    width: 930,
+    height: 523,
   },
   stats: [
     ["57 s", "To process a full commented sheet"],
